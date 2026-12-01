@@ -1,7 +1,7 @@
 ---
 title: "List of MicroSims for Open Study Buddy"
 description: "A list of all the MicroSims used in the Open Study Buddy course"
-image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
 og:image: /sims/index-screen-image.png
 hide:
     toc

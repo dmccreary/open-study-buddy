@@ -4,7 +4,7 @@ description: "Change attempts, timeout, base and cap to see the exponential back
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/retry-backoff-explorer/retry-backoff-explorer.png
+image: sims/retry-backoff-explorer/retry-backoff-explorer.png
 og:image: /sims/retry-backoff-explorer/retry-backoff-explorer.png
 twitter:image: /sims/retry-backoff-explorer/retry-backoff-explorer.png
 social:

@@ -42,7 +42,11 @@ Where things live:
 ```
 mkdocs.yml                  site config and nav (the single source of nav truth)
 CONTENT-GENERATION-GUIDE.md content rules — read before generating
-plugins/social_override.py  og:/twitter: meta-tag hook
+overrides/main.html         og:/twitter: meta-tag theme override (works on
+                             both MkDocs and Zensical; this book also builds
+                             with Zensical via `.github/workflows/docs.yml`)
+hooks/mkdocs_serve_warning.py  MkDocs-only guard: warns on `mkdocs serve`
+                             (Zensical never loads it)
 docs/chapters/              chapter content, one directory per chapter
 docs/learning-graph/        concept list, taxonomy, dependency graph, metrics
 docs/sims/                  MicroSims, one directory per sim

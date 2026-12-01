@@ -4,7 +4,7 @@ description: "Pick the simplest implementation, from plain Python to viper and i
 status: built
 library: p5.js
 bloom_level: Evaluate
-image: /sims/speedup-chooser/speedup-chooser.png
+image: sims/speedup-chooser/speedup-chooser.png
 og:image: /sims/speedup-chooser/speedup-chooser.png
 twitter:image: /sims/speedup-chooser/speedup-chooser.png
 social:

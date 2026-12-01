@@ -4,7 +4,7 @@ description: "AND two IPv4 addresses with a netmask to find their network addres
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/same-subnet-checker/same-subnet-checker.png
+image: sims/same-subnet-checker/same-subnet-checker.png
 og:image: /sims/same-subnet-checker/same-subnet-checker.png
 twitter:image: /sims/same-subnet-checker/same-subnet-checker.png
 social:

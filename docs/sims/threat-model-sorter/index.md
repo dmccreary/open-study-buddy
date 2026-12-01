@@ -4,7 +4,7 @@ description: "Rank 10 classroom threats by likelihood times impact, breaking tie
 status: built
 library: p5.js
 bloom_level: Evaluate
-image: /sims/threat-model-sorter/threat-model-sorter.png
+image: sims/threat-model-sorter/threat-model-sorter.png
 og:image: /sims/threat-model-sorter/threat-model-sorter.png
 twitter:image: /sims/threat-model-sorter/threat-model-sorter.png
 social:

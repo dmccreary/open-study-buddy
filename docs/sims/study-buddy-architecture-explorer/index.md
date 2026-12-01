@@ -4,7 +4,7 @@ description: "Click each kit part and the buddy server to see its job and connec
 status: built
 library: vis-network
 bloom_level: Remember
-image: /sims/study-buddy-architecture-explorer/study-buddy-architecture-explorer.png
+image: sims/study-buddy-architecture-explorer/study-buddy-architecture-explorer.png
 og:image: /sims/study-buddy-architecture-explorer/study-buddy-architecture-explorer.png
 twitter:image: /sims/study-buddy-architecture-explorer/study-buddy-architecture-explorer.png
 social:

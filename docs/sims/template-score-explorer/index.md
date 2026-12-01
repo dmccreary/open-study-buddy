@@ -4,7 +4,7 @@ description: "Work through mean subtraction, normalization and a dot product to 
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/template-score-explorer/template-score-explorer.png
+image: sims/template-score-explorer/template-score-explorer.png
 og:image: /sims/template-score-explorer/template-score-explorer.png
 twitter:image: /sims/template-score-explorer/template-score-explorer.png
 social:

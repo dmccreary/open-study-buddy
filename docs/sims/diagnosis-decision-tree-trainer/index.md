@@ -4,7 +4,7 @@ description: "Walk the kit's decision trees for a silent microphone, distorted a
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/diagnosis-decision-tree-trainer/diagnosis-decision-tree-trainer.png
+image: sims/diagnosis-decision-tree-trainer/diagnosis-decision-tree-trainer.png
 og:image: /sims/diagnosis-decision-tree-trainer/diagnosis-decision-tree-trainer.png
 twitter:image: /sims/diagnosis-decision-tree-trainer/diagnosis-decision-tree-trainer.png
 social:

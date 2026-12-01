@@ -4,7 +4,7 @@ description: "Follow a spoken question through eight hops and toggle encryption 
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/data-flow-explorer/data-flow-explorer.png
+image: sims/data-flow-explorer/data-flow-explorer.png
 og:image: /sims/data-flow-explorer/data-flow-explorer.png
 twitter:image: /sims/data-flow-explorer/data-flow-explorer.png
 social:

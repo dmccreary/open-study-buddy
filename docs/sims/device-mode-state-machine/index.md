@@ -4,7 +4,7 @@ description: "Press the three buttons and watch the Study Buddy move between its
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/device-mode-state-machine/device-mode-state-machine.png
+image: sims/device-mode-state-machine/device-mode-state-machine.png
 og:image: /sims/device-mode-state-machine/device-mode-state-machine.png
 twitter:image: /sims/device-mode-state-machine/device-mode-state-machine.png
 social:

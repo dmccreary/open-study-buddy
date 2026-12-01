@@ -4,7 +4,7 @@ description: "Step through MQTT QoS 0, 1 and 2 handshakes with lost packets and 
 status: built
 library: p5.js
 bloom_level: Understand
-image: /sims/mqtt-qos-handshake-stepper/mqtt-qos-handshake-stepper.png
+image: sims/mqtt-qos-handshake-stepper/mqtt-qos-handshake-stepper.png
 og:image: /sims/mqtt-qos-handshake-stepper/mqtt-qos-handshake-stepper.png
 twitter:image: /sims/mqtt-qos-handshake-stepper/mqtt-qos-handshake-stepper.png
 social:

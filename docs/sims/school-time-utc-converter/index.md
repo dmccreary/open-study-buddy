@@ -4,7 +4,7 @@ description: "Convert school-local Chicago times to UTC, including the skipped a
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/school-time-utc-converter/school-time-utc-converter.png
+image: sims/school-time-utc-converter/school-time-utc-converter.png
 og:image: /sims/school-time-utc-converter/school-time-utc-converter.png
 twitter:image: /sims/school-time-utc-converter/school-time-utc-converter.png
 social:

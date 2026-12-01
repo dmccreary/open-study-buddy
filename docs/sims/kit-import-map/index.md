@@ -4,7 +4,7 @@ description: "Explore which kit files import which others, and which folder on t
 status: built
 library: vis-network
 bloom_level: Understand
-image: /sims/kit-import-map/kit-import-map.png
+image: sims/kit-import-map/kit-import-map.png
 og:image: /sims/kit-import-map/kit-import-map.png
 twitter:image: /sims/kit-import-map/kit-import-map.png
 social:

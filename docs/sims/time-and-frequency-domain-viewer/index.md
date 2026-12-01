@@ -4,7 +4,7 @@ description: "Change two sine components and watch the waveform and frequency ba
 status: built
 library: p5.js
 bloom_level: Understand
-image: /sims/time-and-frequency-domain-viewer/time-and-frequency-domain-viewer.png
+image: sims/time-and-frequency-domain-viewer/time-and-frequency-domain-viewer.png
 og:image: /sims/time-and-frequency-domain-viewer/time-and-frequency-domain-viewer.png
 twitter:image: /sims/time-and-frequency-domain-viewer/time-and-frequency-domain-viewer.png
 social:

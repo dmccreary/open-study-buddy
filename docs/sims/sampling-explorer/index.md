@@ -4,7 +4,7 @@ description: "Sample a sine tone at different rates and see aliasing appear abov
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/sampling-explorer/sampling-explorer.png
+image: sims/sampling-explorer/sampling-explorer.png
 og:image: /sims/sampling-explorer/sampling-explorer.png
 twitter:image: /sims/sampling-explorer/sampling-explorer.png
 social:

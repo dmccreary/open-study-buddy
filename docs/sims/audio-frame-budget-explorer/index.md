@@ -4,7 +4,7 @@ description: "Change the main loop's work time and watch the microphone's ring b
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/audio-frame-budget-explorer/audio-frame-budget-explorer.png
+image: sims/audio-frame-budget-explorer/audio-frame-budget-explorer.png
 og:image: /sims/audio-frame-budget-explorer/audio-frame-budget-explorer.png
 twitter:image: /sims/audio-frame-budget-explorer/audio-frame-budget-explorer.png
 social:

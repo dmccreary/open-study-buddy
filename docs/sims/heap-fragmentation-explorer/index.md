@@ -4,7 +4,7 @@ description: "Allocate objects on a fragmented 16-cell heap and see why a reques
 status: built
 library: p5.js
 bloom_level: Understand
-image: /sims/heap-fragmentation-explorer/heap-fragmentation-explorer.png
+image: sims/heap-fragmentation-explorer/heap-fragmentation-explorer.png
 og:image: /sims/heap-fragmentation-explorer/heap-fragmentation-explorer.png
 twitter:image: /sims/heap-fragmentation-explorer/heap-fragmentation-explorer.png
 social:

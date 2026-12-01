@@ -1,7 +1,7 @@
 ---
 title: Sample Gallery
 description: Every sample program for the Open Study Buddy in one place - the labs, the finished demos, sixteen smart clock faces, and ideas for future samples - each with a screenshot and a difficulty level.
-image: /gallery/img/demo-showcase.png
+image: gallery/img/demo-showcase.png
 og:image: /gallery/img/demo-showcase.png
 hide:
     toc

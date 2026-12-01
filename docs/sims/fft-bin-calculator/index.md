@@ -4,7 +4,7 @@ description: "Find the FFT bin for a tone, or the center frequency of a bin, wit
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/fft-bin-calculator/fft-bin-calculator.png
+image: sims/fft-bin-calculator/fft-bin-calculator.png
 og:image: /sims/fft-bin-calculator/fft-bin-calculator.png
 twitter:image: /sims/fft-bin-calculator/fft-bin-calculator.png
 social:

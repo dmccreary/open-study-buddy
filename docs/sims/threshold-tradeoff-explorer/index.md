@@ -4,7 +4,7 @@ description: "Move a wake-word detection threshold and watch false accepts and f
 status: built
 library: p5.js
 bloom_level: Evaluate
-image: /sims/threshold-tradeoff-explorer/threshold-tradeoff-explorer.png
+image: sims/threshold-tradeoff-explorer/threshold-tradeoff-explorer.png
 og:image: /sims/threshold-tradeoff-explorer/threshold-tradeoff-explorer.png
 twitter:image: /sims/threshold-tradeoff-explorer/threshold-tradeoff-explorer.png
 social:

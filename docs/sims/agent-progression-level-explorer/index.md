@@ -4,7 +4,7 @@ description: "See how the buddy server's replies grow across three agent levels 
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/agent-progression-level-explorer/agent-progression-level-explorer.png
+image: sims/agent-progression-level-explorer/agent-progression-level-explorer.png
 og:image: /sims/agent-progression-level-explorer/agent-progression-level-explorer.png
 twitter:image: /sims/agent-progression-level-explorer/agent-progression-level-explorer.png
 social:

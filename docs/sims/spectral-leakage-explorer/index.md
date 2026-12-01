@@ -4,7 +4,7 @@ description: "Compare a tone's spectrum with no window and with the Hann window 
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/spectral-leakage-explorer/spectral-leakage-explorer.png
+image: sims/spectral-leakage-explorer/spectral-leakage-explorer.png
 og:image: /sims/spectral-leakage-explorer/spectral-leakage-explorer.png
 twitter:image: /sims/spectral-leakage-explorer/spectral-leakage-explorer.png
 social:

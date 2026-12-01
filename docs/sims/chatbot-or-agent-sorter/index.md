@@ -4,7 +4,7 @@ description: "Sort 10 described behaviors into chatbot or personal agent, using 
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/chatbot-or-agent-sorter/chatbot-or-agent-sorter.png
+image: sims/chatbot-or-agent-sorter/chatbot-or-agent-sorter.png
 og:image: /sims/chatbot-or-agent-sorter/chatbot-or-agent-sorter.png
 twitter:image: /sims/chatbot-or-agent-sorter/chatbot-or-agent-sorter.png
 social:

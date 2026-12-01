@@ -4,7 +4,7 @@ description: "Change the bit depth and watch a sine wave snap to 2^n levels, sho
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/bit-depth-quantizer/bit-depth-quantizer.png
+image: sims/bit-depth-quantizer/bit-depth-quantizer.png
 og:image: /sims/bit-depth-quantizer/bit-depth-quantizer.png
 twitter:image: /sims/bit-depth-quantizer/bit-depth-quantizer.png
 social:

@@ -87,11 +87,10 @@ Open your browser to `http://127.0.0.1:8000/open-study-buddy/`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+Deployment is automatic: a GitHub Actions workflow
+(`.github/workflows/docs.yml`) builds the site with Zensical and publishes it
+to GitHub Pages on every push to `main`. There is no `mkdocs gh-deploy` step
+to run by hand.
 
 ### Using the Book
 

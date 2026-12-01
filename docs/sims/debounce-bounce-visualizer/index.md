@@ -4,7 +4,7 @@ description: "See a button's contacts bounce on a pin trace and count how many p
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/debounce-bounce-visualizer/debounce-bounce-visualizer.png
+image: sims/debounce-bounce-visualizer/debounce-bounce-visualizer.png
 og:image: /sims/debounce-bounce-visualizer/debounce-bounce-visualizer.png
 twitter:image: /sims/debounce-bounce-visualizer/debounce-bounce-visualizer.png
 social:

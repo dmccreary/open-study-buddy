@@ -4,7 +4,7 @@ description: "Compare ways to upload a 128,000-byte recording and see which fit 
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/chunk-heap-explorer/chunk-heap-explorer.png
+image: sims/chunk-heap-explorer/chunk-heap-explorer.png
 og:image: /sims/chunk-heap-explorer/chunk-heap-explorer.png
 twitter:image: /sims/chunk-heap-explorer/chunk-heap-explorer.png
 social:

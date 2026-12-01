@@ -4,7 +4,7 @@ description: "Step through a small iCalendar feed line by line and choose what t
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/ics-line-parser-stepper/ics-line-parser-stepper.png
+image: sims/ics-line-parser-stepper/ics-line-parser-stepper.png
 og:image: /sims/ics-line-parser-stepper/ics-line-parser-stepper.png
 twitter:image: /sims/ics-line-parser-stepper/ics-line-parser-stepper.png
 social:

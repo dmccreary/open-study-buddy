@@ -4,7 +4,7 @@ description: "Read the bit clock, word select and data lines of an I2S waveform 
 status: built
 library: p5.js
 bloom_level: Understand
-image: /sims/i2s-signal-reader/i2s-signal-reader.png
+image: sims/i2s-signal-reader/i2s-signal-reader.png
 og:image: /sims/i2s-signal-reader/i2s-signal-reader.png
 twitter:image: /sims/i2s-signal-reader/i2s-signal-reader.png
 social:

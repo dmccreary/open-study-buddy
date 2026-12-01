@@ -4,7 +4,7 @@ description: "Predict which button presses a loop that checks the pin every P ms
 status: built
 library: p5.js
 bloom_level: Understand
-image: /sims/polling-versus-interrupt-timeline/polling-versus-interrupt-timeline.png
+image: sims/polling-versus-interrupt-timeline/polling-versus-interrupt-timeline.png
 og:image: /sims/polling-versus-interrupt-timeline/polling-versus-interrupt-timeline.png
 twitter:image: /sims/polling-versus-interrupt-timeline/polling-versus-interrupt-timeline.png
 social:

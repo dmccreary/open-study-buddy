@@ -4,7 +4,7 @@ description: "Choose which of the round display's five regions must be redrawn a
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/dirty-region-planner/dirty-region-planner.png
+image: sims/dirty-region-planner/dirty-region-planner.png
 og:image: /sims/dirty-region-planner/dirty-region-planner.png
 twitter:image: /sims/dirty-region-planner/dirty-region-planner.png
 social:

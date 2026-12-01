@@ -4,7 +4,7 @@ description: "Apply the daily briefing rules to a school calendar and sort each 
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/daily-briefing-composer/daily-briefing-composer.png
+image: sims/daily-briefing-composer/daily-briefing-composer.png
 og:image: /sims/daily-briefing-composer/daily-briefing-composer.png
 twitter:image: /sims/daily-briefing-composer/daily-briefing-composer.png
 social:

@@ -4,7 +4,7 @@ description: "Read the Pico's 194-byte HTTP POST to the buddy server and its rep
 status: built
 library: p5.js
 bloom_level: Understand
-image: /sims/http-request-reader/http-request-reader.png
+image: sims/http-request-reader/http-request-reader.png
 og:image: /sims/http-request-reader/http-request-reader.png
 twitter:image: /sims/http-request-reader/http-request-reader.png
 social:

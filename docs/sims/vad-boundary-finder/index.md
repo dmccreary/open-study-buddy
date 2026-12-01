@@ -4,7 +4,7 @@ description: "Run the four-state voice activity detector on loudness traces and 
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/vad-boundary-finder/vad-boundary-finder.png
+image: sims/vad-boundary-finder/vad-boundary-finder.png
 og:image: /sims/vad-boundary-finder/vad-boundary-finder.png
 twitter:image: /sims/vad-boundary-finder/vad-boundary-finder.png
 social:

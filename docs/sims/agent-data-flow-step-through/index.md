@@ -4,7 +4,7 @@ description: "Step through the eight hops a spoken question takes to become a sp
 status: built
 library: p5.js
 bloom_level: Understand
-image: /sims/agent-data-flow-step-through/agent-data-flow-step-through.png
+image: sims/agent-data-flow-step-through/agent-data-flow-step-through.png
 og:image: /sims/agent-data-flow-step-through/agent-data-flow-step-through.png
 twitter:image: /sims/agent-data-flow-step-through/agent-data-flow-step-through.png
 social:

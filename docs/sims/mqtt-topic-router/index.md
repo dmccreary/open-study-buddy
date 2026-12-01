@@ -4,7 +4,7 @@ description: "Type an MQTT topic and see which subscription filters select it, u
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/mqtt-topic-router/mqtt-topic-router.png
+image: sims/mqtt-topic-router/mqtt-topic-router.png
 og:image: /sims/mqtt-topic-router/mqtt-topic-router.png
 twitter:image: /sims/mqtt-topic-router/mqtt-topic-router.png
 social:

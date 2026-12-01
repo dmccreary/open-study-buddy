@@ -4,7 +4,7 @@ description: "Sort 12 MicroPython statements by whether they allocate heap memor
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/allocation-classifier/allocation-classifier.png
+image: sims/allocation-classifier/allocation-classifier.png
 og:image: /sims/allocation-classifier/allocation-classifier.png
 twitter:image: /sims/allocation-classifier/allocation-classifier.png
 social:

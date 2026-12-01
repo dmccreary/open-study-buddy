@@ -4,7 +4,7 @@ description: "Change the band count and lowest frequency to see how 256 FFT bins
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/log-band-layout-explorer/log-band-layout-explorer.png
+image: sims/log-band-layout-explorer/log-band-layout-explorer.png
 og:image: /sims/log-band-layout-explorer/log-band-layout-explorer.png
 twitter:image: /sims/log-band-layout-explorer/log-band-layout-explorer.png
 social:

@@ -4,7 +4,7 @@ description: "Add up each loop pass's task costs on a timeline and see which pas
 status: built
 library: p5.js
 bloom_level: Analyze
-image: /sims/frame-budget-scheduler-timeline/frame-budget-scheduler-timeline.png
+image: sims/frame-budget-scheduler-timeline/frame-budget-scheduler-timeline.png
 og:image: /sims/frame-budget-scheduler-timeline/frame-budget-scheduler-timeline.png
 twitter:image: /sims/frame-budget-scheduler-timeline/frame-budget-scheduler-timeline.png
 social:

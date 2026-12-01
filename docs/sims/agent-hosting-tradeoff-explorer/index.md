@@ -4,7 +4,7 @@ description: "Compare cloud, self-hosted and school-hosted agents on control, co
 status: built
 library: p5.js
 bloom_level: Evaluate
-image: /sims/agent-hosting-tradeoff-explorer/agent-hosting-tradeoff-explorer.png
+image: sims/agent-hosting-tradeoff-explorer/agent-hosting-tradeoff-explorer.png
 og:image: /sims/agent-hosting-tradeoff-explorer/agent-hosting-tradeoff-explorer.png
 twitter:image: /sims/agent-hosting-tradeoff-explorer/agent-hosting-tradeoff-explorer.png
 social:

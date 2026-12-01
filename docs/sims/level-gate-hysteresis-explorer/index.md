@@ -4,7 +4,7 @@ description: "Compare a single-threshold gate with a hysteresis gate on loudness
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/level-gate-hysteresis-explorer/level-gate-hysteresis-explorer.png
+image: sims/level-gate-hysteresis-explorer/level-gate-hysteresis-explorer.png
 og:image: /sims/level-gate-hysteresis-explorer/level-gate-hysteresis-explorer.png
 twitter:image: /sims/level-gate-hysteresis-explorer/level-gate-hysteresis-explorer.png
 social:

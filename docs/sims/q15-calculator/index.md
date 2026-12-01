@@ -4,7 +4,7 @@ description: "Multiply two Q15 fixed-point numbers, shift the product right by 1
 status: built
 library: p5.js
 bloom_level: Apply
-image: /sims/q15-calculator/q15-calculator.png
+image: sims/q15-calculator/q15-calculator.png
 og:image: /sims/q15-calculator/q15-calculator.png
 twitter:image: /sims/q15-calculator/q15-calculator.png
 social:
