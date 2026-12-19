@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t2 d2"><title id="t2">How the game moves between its screens</title><desc id="d2">Start screen, any button leads to Ask the question, any button leads to Play the sound, then NEXT or PREVIOUS chooses another animal and returns to Ask.</desc><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs><rect width="900" height="250" fill="#fff"/>
+<rect x="30" y="60" width="200" height="80" rx="8" fill="#E3F2FD" stroke="#777" stroke-width="1.5"/>
+<text x="130" y="95" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">Start</text>
+<text x="130" y="120" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">"Animal Sounds"</text>
+<rect x="350" y="60" width="200" height="80" rx="8" fill="#FFF3E0" stroke="#777" stroke-width="1.5"/>
+<text x="450" y="95" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">Ask</text>
+<text x="450" y="120" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">"What does the cow say?"</text>
+<rect x="670" y="60" width="200" height="80" rx="8" fill="#E8F5E9" stroke="#777" stroke-width="1.5"/>
+<text x="770" y="95" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">Answer</text>
+<text x="770" y="120" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">"Moo!"</text>
+<path d="M232,100 L346,100" stroke="#333" stroke-width="2.5" marker-end="url(#m)"/>
+<text x="289" y="88" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">any button</text>
+<path d="M552,100 L666,100" stroke="#333" stroke-width="2.5" marker-end="url(#m)"/>
+<text x="609" y="88" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">any button</text>
+<path d="M770,142 L770,200 L450,200 L450,146" stroke="#333" stroke-width="2.5" fill="none" marker-end="url(#m)"/>
+<text x="610" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">NEXT or PREVIOUS picks another animal</text>
+</svg>
