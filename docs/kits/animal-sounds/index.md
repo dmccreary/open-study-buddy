@@ -83,7 +83,7 @@ case and check each item:
 
 When you plan the case, leave an opening for the sound.  I did this in the photo above by
 mounting the speaker under the clear Plexiglass top and drilling holes above the speaker.
-I used eight one-inch Philips-head screws that can be easily unscrewed to access the AA
+I used eight one-inch Phillips-head screws that can be easily unscrewed to access the AA
 battery pack and the USB port for reprogramming.
 
 ## Adding a Quiz
