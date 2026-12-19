@@ -81,9 +81,12 @@ case and check each item:
 - The volume is gentle with the speaker close to your ear. Set `VOLUME` in `config.py`.
 - An adult stays nearby while the child plays.
 
-When you plan the case, leave an opening for the sound and a way to reach the Pico's USB connector,
-so you can add animals later.
+When you plan the case, leave an opening for the sound.  I did this in the photo above by
+mounting the speaker under the clear Plexiglass top and drilling holes above the speaker.
+I used eight one-inch Philips-head screws that can be easily unscrewed to access the AA
+battery pack and the USB port for reprogramming.
 
-!!! note "Case in progress"
-    The case for this kit is being made now. Photos and build notes will be added here when it is
-    finished.
+## Adding a Quiz
+
+We can also add a quiz function so that the child can see an animal and press a button repeatedly to select the correct animal.
+
