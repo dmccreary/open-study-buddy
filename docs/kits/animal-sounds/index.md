@@ -7,6 +7,8 @@ description: "Build a talking toy for a toddler: a Raspberry Pi Pico 2 with a ro
 
 ![](./img/animal-sounds-boxed.jpg)
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8XPgnLhMRB8?si=b9qL-kmCACcx1Bml" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 !!! mascot-welcome "Build a Toy Somebody Will Love"
     ![Sage waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
     Most projects end up on your own desk. This one ends up in the hands of a two-year-old who will laugh every time the cow says "moo." You will build it, test it, and put your own voice inside it. Let's listen closely!
