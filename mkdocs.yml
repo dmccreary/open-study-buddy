@@ -81,7 +81,12 @@ nav:
           - "Lab 17: A Whistle Tuner": kits/study-buddy-base/17-whistle-tuner.md
           - "Lab 18: From Radio Waves to the Weather": kits/study-buddy-base/18-network-layers.md
           - "Lab 19: Pattern Memory Game": kits/study-buddy-base/19-pattern-game.md
-      - Animal Sounds:
+      - Animal Sounds Kit:
+          - Overview: kits/animal-sounds/index.md
+          - Wiring and Power: kits/animal-sounds/wiring.md
+          - Load and Test: kits/animal-sounds/testing.md
+          - How the Game Works: kits/animal-sounds/how-it-works.md
+          - Make It Your Own: kits/animal-sounds/customize.md
           - Suggested Sounds: src/animal-sounds/suggested-sounds.md
 
   - Sample Gallery: gallery/index.md

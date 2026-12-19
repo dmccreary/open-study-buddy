@@ -1,7 +1,7 @@
 # picture.py -- show a .pic file (made by tools/make-pictures.py).
 #
-# A full-color 240x240 picture is 115,200 bytes, so twelve would fill a
-# third of the Pico 2's flash. A .pic file stores 16 colors and then one
+# A full-color 240x240 picture is 115,200 bytes, so twelve would fill nearly
+# half of the Pico 2's flash. A .pic file stores 16 colors and then one
 # 4-bit color number per pixel, which is 4 times smaller.
 #
 #   bytes 0-3     "PIC4"
