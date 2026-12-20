@@ -88,6 +88,9 @@ nav:
           - How the Game Works: kits/animal-sounds/how-it-works.md
           - Make It Your Own: kits/animal-sounds/customize.md
           - Suggested Sounds: src/animal-sounds/suggested-sounds.md
+      - Sounds Around Us Kit:
+          - Overview: kits/sounds-around-us/index.md
+          - Sound Credits: kits/sounds-around-us/sound-credits.md
 
   - Sample Gallery: gallery/index.md
 
