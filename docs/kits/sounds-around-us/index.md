@@ -26,7 +26,7 @@ The list starts inside the house and moves out to the street.
 | 1 | Doorbell | A two-note "ding, dong" |
 | 2 | Door | Somebody knocking |
 | 3 | Phone | The bell in an old telephone, ringing twice |
-| 4 | Microwave | Three long beeps |
+| 4 | Microwave | Three beeps |
 | 5 | Vacuum | The motor starting up and running |
 | 6 | Toilet | One flush |
 | 7 | Clock | A wall clock ticking |
