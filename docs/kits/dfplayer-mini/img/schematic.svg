@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1200" width="1100" height="1200" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>DFPlayer Mini kit schematic</title><desc>U1 Raspberry Pi Pico 2, U2 DFPlayer Mini, R1 1 kilohm, C1 470 microfarad, BT1 three AA cells, SW1 NEXT, SW2 CATEGORY, SW3 power, LS1 speaker and U3 round display.</desc>
+<rect x="0" width="1100" height="1200" fill="#fff"/>
+<text x="550" y="34" font-size="22" fill="#222222" text-anchor="middle" font-weight="bold">Story and Music Box: Schematic</text>
+<text x="60" y="90" font-size="15" fill="#222222" text-anchor="start" font-weight="bold">Power</text>
+<polyline points="90,150 90,120 160,120" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="196,120 370,120" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370,120 370,104" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="356,104 384,104" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="97" font-size="13" fill="#D32F2F" text-anchor="middle" font-weight="bold">VSYS</text>
+<polyline points="70,150 110,150" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,162 100,162" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70,174 110,174" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,186 100,186" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,186 90,210" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90,210 90,222" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="75,222 105,222" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80,228 100,228" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="85,234 95,234" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="154" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">+</text>
+<text x="122" y="165" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">BT1</text>
+<text x="122" y="182" font-size="12" fill="#222222" text-anchor="start" font-weight="normal">3 &#215; AA</text>
+<circle cx="160" cy="120" r="4" fill="#fff" stroke="#222222" stroke-width="2"/>
+<circle cx="196" cy="120" r="4" fill="#fff" stroke="#222222" stroke-width="2"/>
+<polyline points="163,117 193,103" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="178" y="145" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">SW3</text>
+<rect x="330" y="250" width="180" height="850" rx="0" fill="#FFFDE7" stroke="#222222" stroke-width="2"/>
+<text x="420" y="278" font-size="15" fill="#222222" text-anchor="middle" font-weight="bold">U1</text>
+<text x="420" y="298" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">Raspberry Pi Pico 2</text>
+<rect x="720" y="250" width="180" height="430" rx="0" fill="#FFFDE7" stroke="#222222" stroke-width="2"/>
+<text x="810" y="278" font-size="15" fill="#222222" text-anchor="middle" font-weight="bold">U2</text>
+<text x="810" y="298" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">DFPlayer Mini</text>
+<polyline points="510,340 540,340" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="345" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP0 TX</text>
+<text x="525" y="335" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">1</text>
+<polyline points="510,380 540,380" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="385" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP1 RX</text>
+<text x="525" y="375" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">2</text>
+<polyline points="510,420 540,420" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="425" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP8</text>
+<text x="525" y="415" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">11</text>
+<polyline points="330,340 300,340" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="338" y="345" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">VSYS</text>
+<text x="315" y="335" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">39</text>
+<polyline points="330,440 300,440" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="338" y="445" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">GP14</text>
+<text x="315" y="435" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">19</text>
+<polyline points="330,540 300,540" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="338" y="545" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">GP15</text>
+<text x="315" y="535" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">20</text>
+<polyline points="330,640 300,640" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="338" y="645" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">GND</text>
+<text x="315" y="635" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">18, 38</text>
+<rect x="720" y="720" width="180" height="380" rx="0" fill="#FFFDE7" stroke="#222222" stroke-width="2"/>
+<text x="810" y="748" font-size="15" fill="#222222" text-anchor="middle" font-weight="bold">U3</text>
+<text x="810" y="768" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">GC9B72 display</text>
+<polyline points="510,800 540,800" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="805" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP2</text>
+<text x="525" y="795" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">4</text>
+<polyline points="540,800 690,800" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,800 720,800" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="805" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">SCL</text>
+<polyline points="510,840 540,840" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="845" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP3</text>
+<text x="525" y="835" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">5</text>
+<polyline points="540,840 690,840" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,840 720,840" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="845" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">SDA</text>
+<polyline points="510,880 540,880" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="885" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP4</text>
+<text x="525" y="875" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">6</text>
+<polyline points="540,880 690,880" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,880 720,880" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="885" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">RST</text>
+<polyline points="510,920 540,920" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="925" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP5</text>
+<text x="525" y="915" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">7</text>
+<polyline points="540,920 690,920" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,920 720,920" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="925" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">DC</text>
+<polyline points="510,960 540,960" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="965" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP6</text>
+<text x="525" y="955" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">9</text>
+<polyline points="540,960 690,960" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,960 720,960" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="965" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">CS</text>
+<polyline points="510,1000 540,1000" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="1005" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GP7</text>
+<text x="525" y="995" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">10</text>
+<polyline points="540,1000 690,1000" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,1000 720,1000" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="1005" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">BL</text>
+<polyline points="510,1040 540,1040" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="1045" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">3V3</text>
+<text x="525" y="1035" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">36</text>
+<polyline points="540,1040 690,1040" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,1040 720,1040" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="1045" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">VCC</text>
+<polyline points="510,1080 540,1080" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="1085" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">GND</text>
+<text x="525" y="1075" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">8</text>
+<polyline points="540,1080 720,1080" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="1085" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">GND</text>
+<polyline points="620,1080 620,1090" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620" cy="1080" r="4.5" fill="#222222" stroke="none" stroke-width="2"/>
+<polyline points="620,1090 620,1102" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="605,1102 635,1102" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,1108 630,1108" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="615,1114 625,1114" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,340 300,320" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,320 300,304" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="286,304 314,304" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="297" font-size="13" fill="#D32F2F" text-anchor="middle" font-weight="bold">VSYS</text>
+<polyline points="300,640 300,650" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,650 300,662" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="285,662 315,662" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,668 310,668" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="295,674 305,674" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="720,340 690,340" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="345" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">RX</text>
+<text x="705" y="335" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">2</text>
+<polyline points="720,380 690,380" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="385" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">TX</text>
+<text x="705" y="375" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">3</text>
+<polyline points="720,420 690,420" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="425" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">BUSY</text>
+<text x="705" y="415" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">16</text>
+<polyline points="720,480 690,480" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="485" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">VCC</text>
+<text x="705" y="475" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">1</text>
+<polyline points="720,640 690,640" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="728" y="645" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">GND</text>
+<text x="705" y="635" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">7, 10</text>
+<polyline points="900,340 930,340" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="345" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">SPK1</text>
+<text x="915" y="335" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">8</text>
+<polyline points="900,420 930,420" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="425" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">SPK2</text>
+<text x="915" y="415" font-size="10" fill="#666" text-anchor="middle" font-weight="normal">6</text>
+<polyline points="540,340 580,340" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="580" y="330" width="60" height="20" rx="0" fill="#fff" stroke="#222222" stroke-width="2"/>
+<polyline points="640,340 690,340" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610" y="322" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">R1  1 k&#937;</text>
+<polyline points="540,380 690,380" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="540,420 690,420" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="690,480 620,480" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,480 620,464" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="606,464 634,464" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="620" y="457" font-size="13" fill="#D32F2F" text-anchor="middle" font-weight="bold">VSYS</text>
+<polyline points="620,480 620,540" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="602,540 638,540" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="602,554 638,554" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,554 620,640" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,640 690,640" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,640 620,650" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,650 620,662" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="605,662 635,662" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,668 630,668" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="615,674 625,674" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620" cy="480" r="4.5" fill="#222222" stroke="none" stroke-width="2"/>
+<circle cx="620" cy="640" r="4.5" fill="#222222" stroke="none" stroke-width="2"/>
+<text x="598" y="536" font-size="15" fill="#222222" text-anchor="end" font-weight="bold">+</text>
+<text x="646" y="544" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">C1</text>
+<text x="646" y="560" font-size="12" fill="#222222" text-anchor="start" font-weight="normal">470 &#181;F</text>
+<polyline points="930,340 970,340 970,362 990,362" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="930,420 970,420 970,398 990,398" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="990" y="352" width="20" height="56" rx="0" fill="#fff" stroke="#222222" stroke-width="2"/>
+<polygon points="1010,352 1042,328 1042,432 1010,408" fill="#fff" stroke="#222222" stroke-width="2"/>
+<text x="1016" y="456" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">LS1</text>
+<text x="1016" y="473" font-size="12" fill="#222222" text-anchor="middle" font-weight="normal">8 &#937;, &#8804; 3 W</text>
+<polyline points="300,440 230,440" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="194,440 130,440 130,470" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,470 130,482" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="115,482 145,482" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,488 140,488" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="125,494 135,494" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="194" cy="440" r="4" fill="#fff" stroke="#222222" stroke-width="2"/>
+<circle cx="230" cy="440" r="4" fill="#fff" stroke="#222222" stroke-width="2"/>
+<polyline points="192,426 232,426" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="212,426 212,412" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="212" y="464" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">SW1 NEXT</text>
+<polyline points="300,540 230,540" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="194,540 130,540 130,570" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,570 130,582" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="115,582 145,582" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120,588 140,588" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="125,594 135,594" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="194" cy="540" r="4" fill="#fff" stroke="#222222" stroke-width="2"/>
+<circle cx="230" cy="540" r="4" fill="#fff" stroke="#222222" stroke-width="2"/>
+<polyline points="192,526 232,526" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="212,526 212,512" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="212" y="564" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">SW2 CATEGORY</text>
+<text x="40" y="1150" font-size="13" fill="#D32F2F" text-anchor="start" font-weight="bold">Turn SW3 OFF before you plug in USB.</text>
+<text x="40" y="1175" font-size="13" fill="#222222" text-anchor="start" font-weight="normal">Pins of U2 that are not drawn (4, 5, 9, 11 to 15) are left unconnected.</text>
+</svg>

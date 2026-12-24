@@ -91,6 +91,9 @@ nav:
       - Sounds Around Us Kit:
           - Overview: kits/sounds-around-us/index.md
           - Sound Credits: kits/sounds-around-us/sound-credits.md
+      - Story and Music Box Kit:
+          - Overview: kits/dfplayer-mini/index.md
+          - Wiring and Schematic: kits/dfplayer-mini/wiring.md
 
   - Sample Gallery: gallery/index.md
 
