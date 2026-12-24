@@ -86,6 +86,9 @@ The starter clips use simple tones, the sounds from the
 for personal, non-commercial use only. Put your own MP3 recordings in the `sdcard` folder under the same
 numbers, then run the tool again.
 
+To put your own voice on the box, see [Record Your Own Sounds](recording.md) and the
+[Story Scripts](story-scripts.md).
+
 ## Wire It
 
 Follow the [hookup diagram and schematic](wiring.md).

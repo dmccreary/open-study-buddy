@@ -94,6 +94,8 @@ nav:
       - Story and Music Box Kit:
           - Overview: kits/dfplayer-mini/index.md
           - Wiring and Schematic: kits/dfplayer-mini/wiring.md
+          - Record Your Own Sounds: kits/dfplayer-mini/recording.md
+          - Story Scripts: kits/dfplayer-mini/story-scripts.md
 
   - Sample Gallery: gallery/index.md
 
