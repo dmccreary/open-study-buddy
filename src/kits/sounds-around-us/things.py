@@ -31,6 +31,10 @@ THINGS = (
     ("fire_engine", "Wee-oo!"),
 )
 
+# The words under the picture, when they should differ from the name. The
+# question still uses the name: "What sound does the door make?"
+TITLES = {"door": "door knocking"}
+
 # The phone recording is one ring. Anything listed here plays its sound
 # twice. Python needs the comma after a single name.
 PLAY_TWICE = ("phone",)
@@ -40,6 +44,11 @@ PAUSE_MS = 100               # extra quiet between the two
 def label(name):
     """The name as people write it: "fire_engine" becomes "fire engine"."""
     return name.replace("_", " ")
+
+
+def title(name):
+    """The words to show under the picture."""
+    return TITLES.get(name, label(name))
 
 
 def question_file(name):
@@ -54,9 +63,11 @@ def picture_file(name):
     return "pictures/{}.pic".format(name)
 
 
-def play_sound(speaker, name):
-    """Play the thing's sound, twice if it is in PLAY_TWICE."""
-    speaker.play_wav(sound_file(name))
-    if name in PLAY_TWICE:
-        speaker.rest(PAUSE_MS)
-        speaker.play_wav(sound_file(name))
+def play_sound(speaker, name, stop=None):
+    """Play the thing's sound, twice if it is in PLAY_TWICE. Returns
+    stop()'s answer if it cut the sound off (see lib/speaker.py)."""
+    answer = speaker.play_wav(sound_file(name), stop=stop)
+    if name in PLAY_TWICE and not answer:
+        answer = (speaker.rest(PAUSE_MS, stop)
+                  or speaker.play_wav(sound_file(name), stop=stop))
+    return answer

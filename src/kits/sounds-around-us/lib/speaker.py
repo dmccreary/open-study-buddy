@@ -2,6 +2,10 @@
 #
 # play_wav() streams a recording from flash 1024 samples at a time, so a
 # long clip needs no more RAM than a short one.
+#
+# play_wav() and rest() can stop early. Pass a function as "stop" and it is
+# called about every 16 ms. As soon as it returns anything true, the sound
+# is cut off and that answer is returned.
 
 import micropython
 import math
@@ -13,6 +17,7 @@ from machine import I2S, Pin
 import config
 
 BUFFER_BYTES = 8192          # the I2S driver holds 256 ms of sound
+PIECE = 256                  # samples queued between calls to stop()
 
 
 # Microsoft IMA WAV stores a fresh predictor and step index in each block.
@@ -77,10 +82,20 @@ class Speaker:
             bclk, lrc, din = (config.I2S_BCLK_PIN, config.I2S_LRC_PIN,
                               config.I2S_DIN_PIN)
             config.set_gain()
+        self._pins = (bclk, lrc, din)
+        self._open()
+
+    def _open(self):
+        bclk, lrc, din = self._pins
         self._ends_at = time.ticks_ms()
         self.audio = I2S(config.I2S_ID, sck=Pin(bclk), ws=Pin(lrc),
                          sd=Pin(din), mode=I2S.TX, bits=16,
                          format=I2S.MONO, rate=self.rate, ibuf=BUFFER_BYTES)
+
+    def cut_off(self):
+        """Go silent now, throwing away the sound still in the buffer."""
+        self.audio.deinit()
+        self._open()
 
     def _write(self, samples):
         """Queue 16-bit samples. Returns once they are in the buffer."""
@@ -91,15 +106,43 @@ class Speaker:
             self._ends_at, len(samples) * 1000 // self.rate)
         self.audio.write(samples)
 
-    def wait(self):
-        """Stand still until everything queued has been heard."""
-        left = time.ticks_diff(self._ends_at, time.ticks_ms())
-        if left > 0:
-            time.sleep_ms(left + 30)
+    def _write_until(self, samples, stop):
+        """Queue samples in small pieces, calling stop() before each one.
+        Returns stop()'s answer if it cut the sound off, or None."""
+        if stop is None:
+            self._write(samples)
+            return None
+        view = memoryview(samples)
+        for start in range(0, len(samples), PIECE):
+            answer = stop()
+            if answer:
+                self.cut_off()
+                return answer
+            self._write(view[start:start + PIECE])
+        return None
 
-    def rest(self, ms):
+    def wait(self, stop=None):
+        """Stand still until everything queued has been heard. Returns
+        stop()'s answer if it cut the sound off, or None."""
+        left = time.ticks_diff(self._ends_at, time.ticks_ms())
+        if left <= 0:
+            return None
+        if stop is None:
+            time.sleep_ms(left + 30)
+            return None
+        ends_at = time.ticks_add(self._ends_at, 30)
+        while time.ticks_diff(ends_at, time.ticks_ms()) > 0:
+            answer = stop()
+            if answer:
+                self.cut_off()
+                return answer
+            time.sleep_ms(5)
+        return None
+
+    def rest(self, ms, stop=None):
         """Play silence."""
-        self._write(array("h", bytes(self.rate * ms // 1000 * 2)))
+        return self._write_until(
+            array("h", bytes(self.rate * ms // 1000 * 2)), stop)
 
     def tone(self, freq, ms, volume=None):
         """Play one sine-wave note."""
@@ -114,8 +157,9 @@ class Speaker:
             samples[i] = int(peak * level * math.sin(step * i))
         self._write(samples)
 
-    def play_wav(self, path, volume=None):
-        """Stream mono PCM at the output rate or 8 kHz IMA ADPCM."""
+    def play_wav(self, path, volume=None, stop=None):
+        """Stream mono PCM at the output rate or 8 kHz IMA ADPCM. Returns
+        stop()'s answer if it cut the sound off, or None."""
         volume = config.VOLUME if volume is None else volume
         with open(path, "rb") as f:
             size, block_size = self._find_sound(f, path)
@@ -127,7 +171,9 @@ class Speaker:
                     if f.readinto(data) != block_size:
                         raise ValueError("Short IMA block in " + path)
                     _decode_ima(data, out, volume)
-                    self._write(out)
+                    answer = self._write_until(out, stop)
+                    if answer:
+                        return answer
                     size -= block_size
             else:
                 block = array("h", bytes(2048))
@@ -139,9 +185,11 @@ class Speaker:
                         raise ValueError("Short PCM data in " + path)
                     for i in range(len(chunk)):
                         block[i] = block[i] * volume // 100
-                    self._write(chunk)
+                    answer = self._write_until(chunk, stop)
+                    if answer:
+                        return answer
                     size -= count
-        self.wait()
+        return self.wait(stop)
 
     def _find_sound(self, f, path):
         """Return data bytes and IMA block size (zero for PCM)."""

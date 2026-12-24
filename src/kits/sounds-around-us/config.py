@@ -86,6 +86,14 @@ SAMPLE_RATE = 16000
 BUTTON_NEXT_PIN = 14
 BUTTON_PREVIOUS_PIN = 15
 
+# May a press cut off the question or the sound that is playing? False
+# makes the toy finish every clip before it listens to the buttons.
+PRESS_STOPS_SOUND = True
+
+# Toddlers bang on buttons. Presses in the first part of each clip are
+# ignored, so that a fast series of presses does not silence everything.
+LISTEN_AFTER_MS = 500
+
 # ----------------------------------------------------------------- colors
 BLACK = 0x0000
 WHITE = 0xFFFF

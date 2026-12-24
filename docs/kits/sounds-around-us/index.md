@@ -24,7 +24,7 @@ The list starts inside the house and moves out to the street.
 | Number | Picture | Sound |
 |---:|---------|-------|
 | 1 | Doorbell | A two-note "ding, dong" |
-| 2 | Door | Somebody knocking |
+| 2 | Door Knocking | Somebody knocking |
 | 3 | Phone | The bell in an old telephone, ringing twice |
 | 4 | Microwave | Three beeps |
 | 5 | Vacuum | The motor starting up and running |
@@ -45,6 +45,11 @@ came from.
 2. A picture appears, and the toy asks its question.
 3. Press either button to hear the sound.
 4. Press **NEXT** for the next picture or **PREVIOUS** to go back one.
+
+You don't have to wait for the toy to stop talking. A press during the question skips to the sound, and a
+press during the sound changes the picture. The toy ignores presses in the first half second of each clip,
+so a child who bangs on the buttons still hears something. To make it finish every clip, set
+`PRESS_STOPS_SOUND = False` in `config.py`.
 
 Pause before step 3 and let the child make the sound first. That guess is the best part of the game.
 
@@ -96,9 +101,9 @@ The sounds of *your* home are even better than ours. A child knows their own doo
 phone, along with your microwave and your front door, and follow the
 [Sound Credits](sound-credits.md#how-we-prepared-them) page to convert the clips.
 
-!!! mascot-warning "Replace the Computer Voice Before You Share"
-    ![Sage warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
-    The 12 questions come with a computer voice so that you can test the toy right away. Apple allows its voices only for personal, non-commercial projects. Record the questions in your own voice before you publish or sell your version.
+The 12 questions are spoken in the author's own voice. To use yours, record yourself reading all 12 in
+order, pausing two seconds after each one. Then run `python3 tools/split-voice.py` with the name of your
+recording, and upload the kit again.
 
 ## Try This
 

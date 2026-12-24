@@ -11,12 +11,17 @@
 #   4. NEXT goes to the next picture, PREVIOUS goes back one, and that
 #      picture's question is asked (step 2 again).
 #
-# Two-year-olds bang on buttons. Presses made while the toy is talking are
-# ignored, so every sentence gets finished, and holding a button down
-# counts as one press.
+# A press while the toy is talking cuts it off and does the next step right
+# away. During the question it plays the answer, and during the answer it
+# changes the picture.
+#
+# Two-year-olds bang on buttons, so presses in the first half second of
+# each clip are ignored, and holding a button down counts as one press. To
+# finish every clip no matter what, set PRESS_STOPS_SOUND to False in
+# config.py.
 
 NAME = "08-main-template.py"
-VERSION = "1.0"
+VERSION = "1.1"
 print("{} v{}".format(NAME, VERSION))
 
 import time
@@ -46,21 +51,52 @@ next_button, previous_button = config.init_buttons()
 speaker = Speaker()
 
 
+class PressWatcher:
+    """Call it again and again to look for one new press. It returns NEXT
+    or PREVIOUS once, and 0 the rest of the time.
+
+    Both buttons must be up for DEBOUNCE_MS before a press counts. That
+    skips the end of the last press, and anything still being held.
+    Presses in the first ignore_ms are skipped too."""
+
+    def __init__(self, ignore_ms=0):
+        self.ignore_ms = ignore_ms
+        self.started = time.ticks_ms()
+        self.up_since = None         # None while a button is down
+
+    def __call__(self):
+        now = time.ticks_ms()
+        if next_button.value() == 0:
+            button = NEXT
+        elif previous_button.value() == 0:
+            button = PREVIOUS
+        else:
+            if self.up_since is None:
+                self.up_since = now
+            return 0
+        is_new = (self.up_since is not None
+                  and time.ticks_diff(now, self.up_since) >= DEBOUNCE_MS)
+        self.up_since = None
+        if is_new and time.ticks_diff(now, self.started) >= self.ignore_ms:
+            return button
+        return 0
+
+
 def wait_for_press():
     """Wait for a new press. Returns NEXT or PREVIOUS."""
-    # First wait until both buttons have been up for DEBOUNCE_MS. That
-    # skips the end of the last press, and anything still being held.
-    up_since = time.ticks_ms()
-    while time.ticks_diff(time.ticks_ms(), up_since) < DEBOUNCE_MS:
-        if next_button.value() == 0 or previous_button.value() == 0:
-            up_since = time.ticks_ms()
-        time.sleep_ms(2)
+    watcher = PressWatcher()
     while True:
-        if next_button.value() == 0:
-            return NEXT
-        if previous_button.value() == 0:
-            return PREVIOUS
-        time.sleep_ms(5)
+        button = watcher()
+        if button:
+            return button
+        time.sleep_ms(2)
+
+
+def sound_stopper():
+    """What to give the speaker as "stop" for the next clip."""
+    if config.PRESS_STOPS_SOUND:
+        return PressWatcher(config.LISTEN_AFTER_MS)
+    return None
 
 
 def show_start_screen():
@@ -99,7 +135,7 @@ def show_position(current, background):
 
 
 def show_thing(current):
-    """Draw the picture, its name, and where it is in the list."""
+    """Draw the picture, its title, and where it is in the list."""
     name = things.THINGS[current][0]
     try:
         background = picture.show(display, things.picture_file(name),
@@ -109,23 +145,26 @@ def show_thing(current):
         background = config.WHITE
         display.fill(background)
     config.centered_text(display, config.BIG_FONT,
-                         things.label(name).upper(), NAME_Y, INK, background)
+                         things.title(name).upper(), NAME_Y, INK, background)
     show_position(current, background)
 
 
 def ask(name):
-    """Ask the question. A missing clip must not stop the game."""
+    """Ask the question. Returns the button that cut it off, or None.
+    A missing clip must not stop the game."""
     try:
-        speaker.play_wav(things.question_file(name))
+        return speaker.play_wav(things.question_file(name),
+                                stop=sound_stopper())
     except (OSError, ValueError) as error:
         print("Cannot ask about the {}: {}".format(
             things.label(name), error))
 
 
 def answer(name):
-    """Play the sound (twice if it is in PLAY_TWICE)."""
+    """Play the sound (twice if it is in PLAY_TWICE). Returns the button
+    that cut it off, or None."""
     try:
-        things.play_sound(speaker, name)
+        return things.play_sound(speaker, name, sound_stopper())
     except (OSError, ValueError) as error:
         print("Cannot play the {} sound: {}".format(
             things.label(name), error))
@@ -140,14 +179,13 @@ def play():
         name, says = things.THINGS[current]
         print("What sound does the {} make?".format(things.label(name)))
         show_thing(current)
-        ask(name)
-
-        wait_for_press()                  # either button gives the answer
+        if not ask(name):
+            wait_for_press()              # either button gives the answer
         print("  ", says)
-        answer(name)
+        button = answer(name) or wait_for_press()
 
         # NEXT is +1 and PREVIOUS is -1. The % wraps around at both ends.
-        current = (current + wait_for_press()) % len(things.THINGS)
+        current = (current + button) % len(things.THINGS)
 
 
 try:

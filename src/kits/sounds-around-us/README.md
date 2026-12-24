@@ -41,13 +41,28 @@ If the Pico still has the Animal Sounds files, its pictures and clips have
 different names and stay behind. Both sets fit, but you can delete the old ones
 in Thonny.
 
-## The questions are a computer voice
+## Pressing a button while it talks
 
-The clips in `questions/` were made with the macOS `say` command as stand-ins.
-Apple licenses its system voices for personal, non-commercial use only, so
-**record your own voice before you publish or sell anything**. Save each
-recording over the file with the same name. `tools/make-audio.sh` never replaces
-a file that exists.
+A press during the question skips to the answer, and a press during the answer
+changes the picture. Two settings in `config.py` control this:
+
+| Setting | What it does |
+|---|---|
+| `PRESS_STOPS_SOUND` | Set it to `False` to finish every clip before listening |
+| `LISTEN_AFTER_MS` | Ignore presses this early in each clip (500 = half a second) |
+
+## The questions are our own voice
+
+To record your own, read [the script](tools/voice-script.md) into QuickTime
+Player, pausing two seconds after each sentence, then split the recording:
+
+```bash
+python3 tools/split-voice.py ~/Desktop/voice.m4a
+```
+
+This needs ffmpeg. Upload again with `./upload-code.sh`.
+`tools/make-audio.sh` makes a computer-voice stand-in for any missing clip and
+never replaces a file that exists.
 
 ## Changing the sounds
 
