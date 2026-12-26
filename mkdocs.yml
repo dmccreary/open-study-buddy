@@ -96,6 +96,12 @@ nav:
           - Wiring and Schematic: kits/dfplayer-mini/wiring.md
           - Record Your Own Sounds: kits/dfplayer-mini/recording.md
           - Story Scripts: kits/dfplayer-mini/story-scripts.md
+      - Simon Kit:
+          - Overview: kits/simon/index.md
+          - Wiring and Schematic: kits/simon/wiring.md
+          - Load and Test: kits/simon/testing.md
+          - Record Your Voice: kits/simon/record-voices.md
+          - How the Game Works: kits/simon/how-it-works.md
 
   - Sample Gallery: gallery/index.md
 
