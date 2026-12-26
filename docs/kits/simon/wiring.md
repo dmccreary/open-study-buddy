@@ -9,7 +9,7 @@ Unplug the USB cable and switch off the batteries before you move any wire.
 
 ## Hookup Diagram
 
-[![Hookup diagram. The NeoPixel ring's data wire goes to GP0 through a 330 ohm resistor. The amplifier uses GP10 to GP13. The red and green buttons use GP14 and GP15, and the blue and yellow buttons use GP16 and GP17. The batteries go through a switch and a diode to the plus rail, which feeds VSYS, the ring and the amplifier.](img/hookup.svg)](img/hookup.svg)
+[![Hookup diagram. The NeoPixel ring's data wire goes to GP0 through a 330 ohm resistor. The amplifier uses GP8 to GP11. The red and green buttons use GP12 and GP13, and the blue and yellow buttons use GP14 and GP15. The batteries go through a switch and a diode to the plus rail, which feeds VSYS, the ring and the amplifier.](img/hookup.svg)](img/hookup.svg)
 
 *Click the diagram to see it larger.*
 
@@ -47,10 +47,10 @@ The pad marked **DO** is data *out*. Leave it empty.
 
 | Amplifier pin | Goes to |
 |---------------|---------|
-| BCLK | GP10 (pin 14) |
-| LRC | GP11 (pin 15) |
-| DIN | GP12 (pin 16) |
-| GAIN | GP13 (pin 17) |
+| BCLK | GP8 (pin 11) |
+| LRC | GP9 (pin 12) |
+| DIN | GP10 (pin 14) |
+| GAIN | GP11 (pin 15) |
 | SD | no wire |
 | GND | - rail |
 | Vin | + rail |
@@ -58,9 +58,7 @@ The pad marked **DO** is data *out*. Leave it empty.
 
 !!! mascot-warning "Cross the First Two Wires"
     ![Sage warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
-    The board prints its pins as LRC, BCLK, DIN, GAIN, but MicroPython needs LRC on the pin right **after** BCLK. Plug LRC into GP11 and BCLK into GP10, or the speaker stays silent.
-
-These are the same amplifier pins as the [Animal Sounds kit](../animal-sounds/wiring.md).
+    The board prints its pins as LRC, BCLK, DIN, GAIN, but MicroPython needs LRC on the pin right **after** BCLK. Plug LRC into GP9 and BCLK into GP8, or the speaker stays silent. Physical pin 13, between GP9 and GP10, is ground, so skip it.
 
 ## Buttons
 
@@ -69,10 +67,10 @@ Pico's built-in pull-up resistors.
 
 | Button | Corner of the box | Pico pin |
 |--------|-------------------|----------|
-| Red | Top left | GP14 (pin 19) |
-| Green | Top right | GP15 (pin 20) |
-| Blue | Bottom right | GP16 (pin 21) |
-| Yellow | Bottom left | GP17 (pin 22) |
+| Red | Top left | GP12 (pin 16) |
+| Green | Top right | GP13 (pin 17) |
+| Blue | Bottom right | GP14 (pin 19) |
+| Yellow | Bottom left | GP15 (pin 20) |
 
 If a button has four legs, use two that are **diagonally** across from each other.
 
@@ -88,7 +86,7 @@ The Python program that draws both pictures is
 ## Check Before You Power On
 
 1. The diode's stripe points toward the + rail.
-2. BCLK is on GP10 and LRC is on GP11.
+2. BCLK is on GP8 and LRC is on GP9.
 3. The ring's data wire goes to DI, not DO.
 4. Nothing is connected to the amplifier's SD pin.
 5. The capacitor's striped side is on the - rail.
