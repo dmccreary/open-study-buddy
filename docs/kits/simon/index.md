@@ -89,6 +89,11 @@ All the programs are in
 [`src/kits/simon`](https://github.com/dmccreary/moving-rainbow/tree/master/src/kits/simon) in the
 Moving Rainbow repository.
 
+## Label for the Bottom of the Box
+
+Print the [4 x 4 inch instruction label](label.html) at 100% scale, cut it out and stick it under the
+box. Its QR code opens this page.
+
 ## Ideas for the Box
 
 - Put the four buttons at the corners, in the order red, green, blue, yellow going clockwise.
