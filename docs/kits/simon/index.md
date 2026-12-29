@@ -5,6 +5,8 @@ description: "Build a talking memory game: a Raspberry Pi Pico, a ring of 24 col
 
 # Simon Kit: Match the Colors and Sounds
 
+![Photo of Simon Game](./img/simon-game.jpg)
+
 !!! mascot-welcome "Can You Remember Seven?"
     ![Sage waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
     This box plays a pattern of lights and notes, then waits to see if you can play it back. You'll build it, teach it to talk in your own voice, and challenge your friends. Let's listen closely!
