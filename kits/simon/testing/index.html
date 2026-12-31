@@ -1638,7 +1638,7 @@ the box plays by itself when you switch it on.</p>
 </tr>
 <tr>
 <td><code>02-test-neopixel.py</code></td>
-<td>A white dot goes around once, then each corner gets its own color</td>
+<td>A white dot goes around once, then each quarter gets its own color</td>
 </tr>
 <tr>
 <td><code>03-test-buttons.py</code></td>
@@ -1660,8 +1660,8 @@ the box plays by itself when you switch it on.</p>
 </table>
 <p>Tests 01 and 03 run until you press <strong>Stop</strong>.</p>
 <h2 id="line-up-the-ring">Line Up the Ring<a class="headerlink" href="#line-up-the-ring" title="Permanent link">&para;</a></h2>
-<p>Your ring may be mounted at any angle. If test 02 puts the colors in the wrong corners, change
-<code>TOP_PIXEL</code> in <code>config.py</code>, upload it again and rerun the test. Adding 6 turns the colors one corner
+<p>Your ring may be mounted at any angle. If test 02 puts the colors next to the wrong buttons, change
+<code>TOP_PIXEL</code> in <code>config.py</code>, upload it again and rerun the test. Adding 6 turns the colors one quarter
 clockwise. Smaller numbers make smaller turns, so you can center each quarter on its button.</p>
 <h2 id="change-the-settings">Change the Settings<a class="headerlink" href="#change-the-settings" title="Permanent link">&para;</a></h2>
 <table>
@@ -1726,6 +1726,10 @@ clockwise. Smaller numbers make smaller turns, so you can center each quarter on
 <tr>
 <td>The box restarts when it gets loud</td>
 <td>Fresh batteries, the capacitor, or a lower <code>VOLUME</code></td>
+</tr>
+<tr>
+<td>The volt meter stays dark</td>
+<td>Its VCC <strong>and</strong> Signal wires on the + rail, GND on the - rail</td>
 </tr>
 <tr>
 <td>Works on USB but not on batteries</td>

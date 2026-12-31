@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Build a talking memory game: a Raspberry Pi Pico, a ring of 24 color lights, four corner buttons and a speaker. Watch the pattern, repeat it, and match seven to win.">
+        <meta name="description" content="Build a talking memory game: a Raspberry Pi Pico, a ring of 24 color lights, four big buttons and a speaker. Watch the pattern, repeat it, and match seven to win.">
       
       
         <meta name="author" content="Dan McCreary">
@@ -1522,8 +1522,8 @@
 This box plays a pattern of lights and notes, then waits to see if you can play it back. You'll build it, teach it to talk in your own voice, and challenge your friends. Let's listen closely!</p>
 </div>
 <p>The <strong>Simon kit</strong> is a memory game in a box. A ring of 24 lights is split into four quarters, and each
-quarter faces a big button in the corner of the box. Every color has its own note. The pattern starts
-with one step and grows by one each round. Match seven patterns and you win.</p>
+quarter has a big button of the same color just inside the ring. Every color has its own note. The
+pattern starts with one step and grows by one each round. Match seven patterns and you win.</p>
 <div class="admonition success">
 <p class="admonition-title">Built and tested on hardware</p>
 <p>This kit has been built and tested on real hardware. The photo above shows the finished game.</p>
@@ -1544,7 +1544,7 @@ score. Waiting more than 8 seconds for a button counts as a mistake.</p>
 <table>
 <thead>
 <tr>
-<th>Corner</th>
+<th>Place in the ring</th>
 <th>Button</th>
 <th>Note</th>
 </tr>
@@ -1600,11 +1600,11 @@ score. Waiting more than 8 seconds for a button counts as a mistake.</p>
 <td>Match <strong>15</strong> patterns (memory champions)</td>
 </tr>
 <tr>
-<td>Red + Blue (corner to corner)</td>
+<td>Red + Blue (diagonal)</td>
 <td>Change the loudness: quiet, medium, loud</td>
 </tr>
 <tr>
-<td>Green + Yellow (corner to corner)</td>
+<td>Green + Yellow (diagonal)</td>
 <td>Free play, a four-note piano. Hold two buttons for a second to leave</td>
 </tr>
 </tbody>
@@ -1635,7 +1635,7 @@ with no presses the lights go out. One press wakes them.</p>
 </tr>
 <tr>
 <td>Four large momentary push buttons: red, green, blue, yellow</td>
-<td>One in each corner</td>
+<td>Sit inside the ring, one next to each quarter</td>
 </tr>
 <tr>
 <td>On/off switch</td>
@@ -1654,6 +1654,10 @@ with no presses the lights go out. One press wakes them.</p>
 <td>Steadies the power when the speaker gets loud</td>
 </tr>
 <tr>
+<td>0.28-inch digital volt meter with three wires (optional)</td>
+<td>Shows the battery voltage, so you know when to change the batteries</td>
+</tr>
+<tr>
 <td>330 ohm resistor</td>
 <td>Protects the first pixel's data pin</td>
 </tr>
@@ -1665,6 +1669,9 @@ with no presses the lights go out. One press wakes them.</p>
 </table>
 <p>The amplifier and speaker are the same ones the other Open Study Buddy kits use. See the
 <a href="../../learning-graph/teachers-guide/">Purchasing Guide</a> for where to find them.</p>
+<p>The volt meter comes from this
+<a href="https://www.aliexpress.us/item/3256808193169747.html">AliExpress listing for a 10-pack of 0.28-inch volt meters</a>.
+In December 2026 it cost $6.29 plus $6.52 shipping, or about $1.30 per meter. Pick any color.</p>
 <h2 id="build-it">Build It<a class="headerlink" href="#build-it" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1705,8 +1712,9 @@ Moving Rainbow repository.</p>
 box. Its QR code opens this page.</p>
 <h2 id="ideas-for-the-box">Ideas for the Box<a class="headerlink" href="#ideas-for-the-box" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Put the four buttons at the corners, in the order red, green, blue, yellow going clockwise.</li>
-<li>Center the ring so that each quarter points at its button.</li>
+<li>Put the four buttons inside the ring, in the order red, green, blue, yellow going clockwise.</li>
+<li>Turn the ring so that each quarter is next to its button.</li>
+<li>If you add the volt meter, cut its window in a corner of the lid, outside the ring.</li>
 <li>Cover the ring with thin white plastic or paper to blend each quarter into one glow.</li>
 <li>Drill a group of holes over the speaker, or you'll hardly hear it.</li>
 <li>Keep the battery box and the Pico's USB socket easy to reach.</li>

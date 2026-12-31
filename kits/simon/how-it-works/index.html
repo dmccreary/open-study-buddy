@@ -1610,7 +1610,7 @@
 <a href="https://github.com/dmccreary/moving-rainbow/blob/master/src/kits/simon/06-simon-game.py"><code>06-simon-game.py</code></a>.</p>
 <h2 id="the-pattern-is-a-list">The Pattern Is a List<a class="headerlink" href="#the-pattern-is-a-list" title="Permanent link">&para;</a></h2>
 <p>The game's memory is a Python list. Each round adds one random number from 0 to 3, one for each
-corner:</p>
+color:</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">pattern</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">randint</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
 </span></code></pre></div>
 <p><code>player_turn()</code> walks down the list and compares each press with the number it expects. It returns
