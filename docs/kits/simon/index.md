@@ -80,7 +80,8 @@ The amplifier and speaker are the same ones the other Open Study Buddy kits use.
 
 The volt meter comes from this
 [AliExpress listing for a 10-pack of 0.28-inch volt meters](https://www.aliexpress.us/item/3256808193169747.html).
-In December 2026 it cost $6.29 plus $6.52 shipping, or about $1.30 per meter. Pick any color.
+In December 2026 it cost $6.29 plus $6.52 shipping, or about $1.30 per meter. Red stays
+brightest when the batteries run low. Green and blue look great too, but they fade sooner.
 
 ## Build It
 

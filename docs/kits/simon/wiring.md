@@ -49,7 +49,9 @@ the Pico's VSYS. On most of these meters red is VCC, black is GND and yellow is
 Signal, but check yours before you switch on.
 
 The listing gives a range of 6 to 24 V, and this kit runs a little below that. The meter still works
-in the finished game, but its digits may get dim as the batteries run down.
+in the finished game, but its digits get dim when the voltage drops below about 3.3 V. The red meter
+works best at these low voltages. Choose green or blue if you like the color better, and treat dim
+digits as a sign that the batteries are low.
 
 The meter reads the voltage **after** the diode, so expect a little less than the batteries' own
 voltage. With a USB cable plugged in, it shows the USB power instead. Unplug the cable to check the
