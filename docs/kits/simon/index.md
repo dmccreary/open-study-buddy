@@ -15,9 +15,8 @@ The **Simon kit** is a memory game in a box. A ring of 24 lights is split into f
 quarter faces a big button in the corner of the box. Every color has its own note. The pattern starts
 with one step and grows by one each round. Match seven patterns and you win.
 
-!!! note "Not yet tested on hardware"
-    The programs have been run on a computer with stand-ins for the Pico, the ring, the buttons and
-    the speaker. They have not yet been run on a built kit.
+!!! success "Built and tested on hardware"
+    This kit has been built and tested on real hardware. The photo above shows the finished game.
 
 ## How to Play
 
