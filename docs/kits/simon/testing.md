@@ -36,7 +36,7 @@ mpremote run 02-test-neopixel.py
 | Program | PASS looks like this |
 |---------|----------------------|
 | `01-blink-onboard-led.py` | The Pico's small LED blinks |
-| `02-test-neopixel.py` | A white dot goes around once, then each corner gets its own color |
+| `02-test-neopixel.py` | A white dot goes around once, then each quarter gets its own color |
 | `03-test-buttons.py` | Each button lights the quarter next to it, and the Shell prints its color |
 | `04-test-speaker.py` | Four notes, then one note quiet, medium and loud |
 | `05-test-voices.py` | All six sentences, with no problems listed |
@@ -46,8 +46,8 @@ Tests 01 and 03 run until you press **Stop**.
 
 ## Line Up the Ring
 
-Your ring may be mounted at any angle. If test 02 puts the colors in the wrong corners, change
-`TOP_PIXEL` in `config.py`, upload it again and rerun the test. Adding 6 turns the colors one corner
+Your ring may be mounted at any angle. If test 02 puts the colors next to the wrong buttons, change
+`TOP_PIXEL` in `config.py`, upload it again and rerun the test. Adding 6 turns the colors one quarter
 clockwise. Smaller numbers make smaller turns, so you can center each quarter on its button.
 
 ## Change the Settings
@@ -70,4 +70,5 @@ clockwise. Smaller numbers make smaller turns, so you can center each quarter on
 | A button does nothing | Use diagonal legs, and check its wire to the - rail |
 | A button seems stuck down | Its two wires are on legs that are always joined |
 | The box restarts when it gets loud | Fresh batteries, the capacitor, or a lower `VOLUME` |
+| The volt meter stays dark | Its VCC **and** Signal wires on the + rail, GND on the - rail |
 | Works on USB but not on batteries | Diode direction, the switch, and power on VSYS |

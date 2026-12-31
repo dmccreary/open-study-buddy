@@ -11,7 +11,7 @@ The whole game is in
 ## The Pattern Is a List
 
 The game's memory is a Python list. Each round adds one random number from 0 to 3, one for each
-corner:
+color:
 
 ```python
 pattern.append(randint(0, 3))

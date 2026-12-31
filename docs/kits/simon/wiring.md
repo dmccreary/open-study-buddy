@@ -1,6 +1,6 @@
 ---
 title: "Simon Kit: Wiring and Schematic"
-description: "The hookup diagram, pin tables and full schematic for the Simon kit: a Raspberry Pi Pico, a 24-pixel ring, a MAX98357A amplifier, four buttons and battery power."
+description: "The hookup diagram, pin tables and full schematic for the Simon kit: a Raspberry Pi Pico, a 24-pixel ring, a MAX98357A amplifier, four buttons, battery power and an optional volt meter."
 ---
 
 # Wiring and Schematic
@@ -9,7 +9,7 @@ Unplug the USB cable and switch off the batteries before you move any wire.
 
 ## Hookup Diagram
 
-[![Hookup diagram. The NeoPixel ring's data wire goes to GP0 through a 330 ohm resistor. The amplifier uses GP8 to GP11. The red and green buttons use GP12 and GP13, and the blue and yellow buttons use GP14 and GP15. The batteries go through a switch and a diode to the plus rail, which feeds VSYS, the ring and the amplifier.](img/hookup.svg)](img/hookup.svg)
+[![Hookup diagram. The NeoPixel ring's data wire goes to GP0 through a 330 ohm resistor. The amplifier uses GP8 to GP11. The red and green buttons use GP12 and GP13, and the blue and yellow buttons use GP14 and GP15. The batteries go through a switch and a diode to the plus rail, which feeds VSYS, the ring, the amplifier and the volt meter.](img/hookup.svg)](img/hookup.svg)
 
 *Click the diagram to see it larger.*
 
@@ -32,6 +32,28 @@ switch and diode, and the **- rail** is ground.
 !!! mascot-warning "Use VSYS, Not VBUS"
     ![Sage warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     VBUS has power only while a USB cable is plugged in. If the ring or the amplifier is on VBUS, your box works at your desk and goes dark and silent on batteries.
+
+## Volt Meter (Optional)
+
+A small digital volt meter shows how much power the batteries have left. Get the kind with **three**
+wires, like the [0.28-inch meters on AliExpress](https://www.aliexpress.us/item/3256808193169747.html).
+
+| Meter wire | Goes to |
+|------------|---------|
+| GND | - rail |
+| VCC (powers the meter) | + rail |
+| Signal (the voltage it measures) | + rail |
+
+VCC and Signal share the + rail, so the meter runs on the same voltage it measures. That rail is also
+the Pico's VSYS. On most of these meters red is VCC, black is GND and yellow is
+Signal, but check yours before you switch on.
+
+The listing gives a range of 6 to 24 V, and this kit runs a little below that. The meter still works
+in the finished game, but its digits may get dim as the batteries run down.
+
+The meter reads the voltage **after** the diode, so expect a little less than the batteries' own
+voltage. With a USB cable plugged in, it shows the USB power instead. Unplug the cable to check the
+batteries.
 
 ## NeoPixel Ring
 
@@ -65,7 +87,7 @@ The pad marked **DO** is data *out*. Leave it empty.
 Each button connects its pin to the - rail. No resistors are needed, because the program turns on the
 Pico's built-in pull-up resistors.
 
-| Button | Corner of the box | Pico pin |
+| Button | Place in the ring | Pico pin |
 |--------|-------------------|----------|
 | Red | Top left | GP12 (pin 16) |
 | Green | Top right | GP13 (pin 17) |
@@ -76,7 +98,7 @@ If a button has four legs, use two that are **diagonally** across from each othe
 
 ## Full Schematic
 
-[![Schematic. A three-AA battery feeds a power switch, a Schottky diode and a 470 microfarad capacitor to the VSYS net. The Pico drives a chain of 24 WS2812B pixels through a 330 ohm resistor, a MAX98357A amplifier module with a speaker, and four push buttons to ground.](img/schematic.svg)](img/schematic.svg)
+[![Schematic. A three-AA battery feeds a power switch, a Schottky diode and a 470 microfarad capacitor to the VSYS net. The Pico drives a chain of 24 WS2812B pixels through a 330 ohm resistor, a MAX98357A amplifier module with a speaker, and four push buttons to ground. A volt meter connects between VSYS and ground.](img/schematic.svg)](img/schematic.svg)
 
 *Click the schematic to see it larger.*
 

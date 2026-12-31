@@ -1,6 +1,6 @@
 ---
 title: "Simon Kit"
-description: "Build a talking memory game: a Raspberry Pi Pico, a ring of 24 color lights, four corner buttons and a speaker. Watch the pattern, repeat it, and match seven to win."
+description: "Build a talking memory game: a Raspberry Pi Pico, a ring of 24 color lights, four big buttons and a speaker. Watch the pattern, repeat it, and match seven to win."
 ---
 
 # Simon Kit: Match the Colors and Sounds
@@ -12,8 +12,8 @@ description: "Build a talking memory game: a Raspberry Pi Pico, a ring of 24 col
     This box plays a pattern of lights and notes, then waits to see if you can play it back. You'll build it, teach it to talk in your own voice, and challenge your friends. Let's listen closely!
 
 The **Simon kit** is a memory game in a box. A ring of 24 lights is split into four quarters, and each
-quarter faces a big button in the corner of the box. Every color has its own note. The pattern starts
-with one step and grows by one each round. Match seven patterns and you win.
+quarter has a big button of the same color just inside the ring. Every color has its own note. The
+pattern starts with one step and grows by one each round. Match seven patterns and you win.
 
 !!! success "Built and tested on hardware"
     This kit has been built and tested on real hardware. The photo above shows the finished game.
@@ -32,8 +32,8 @@ You get one second chance. After the first mistake the box blinks the color you 
 again!" and plays the same pattern. The second mistake ends the game, and white pixels show your
 score. Waiting more than 8 seconds for a button counts as a mistake.
 
-| Corner | Button | Note |
-|--------|--------|------|
+| Place in the ring | Button | Note |
+|-------------------|--------|------|
 | Top left | Red | E (659 Hz) |
 | Top right | Green | G (784 Hz) |
 | Bottom right | Blue | C (523 Hz) |
@@ -51,8 +51,8 @@ Hold **two** buttons while you turn the box on, or any time the ring is breathin
 | Red + Green (top) | Match **5** patterns |
 | Green + Blue (right side) | Match **10** patterns |
 | Blue + Yellow (bottom) | Match **15** patterns (memory champions) |
-| Red + Blue (corner to corner) | Change the loudness: quiet, medium, loud |
-| Green + Yellow (corner to corner) | Free play, a four-note piano. Hold two buttons for a second to leave |
+| Red + Blue (diagonal) | Change the loudness: quiet, medium, loud |
+| Green + Yellow (diagonal) | Free play, a four-note piano. Hold two buttons for a second to leave |
 
 The box shows a new goal as that many white pixels. It goes back to 7 when you switch it off.
 
@@ -66,16 +66,21 @@ with no presses the lights go out. One press wakes them.
 | Raspberry Pi Pico (or Pico 2, W or not) | Runs the game |
 | 24-pixel WS2812B NeoPixel ring | Shows the colors |
 | MAX98357A I2S amplifier and a 3 W, 4 or 8 ohm speaker | Play the notes and voices |
-| Four large momentary push buttons: red, green, blue, yellow | One in each corner |
+| Four large momentary push buttons: red, green, blue, yellow | Sit inside the ring, one next to each quarter |
 | On/off switch | Turns the box on |
 | 3 x AA battery box | Powers the box with about 4.5 V |
 | 1N5817 Schottky diode | Keeps USB power out of the batteries |
 | 470 uF capacitor (10 V or more) | Steadies the power when the speaker gets loud |
+| 0.28-inch digital volt meter with three wires (optional) | Shows the battery voltage, so you know when to change the batteries |
 | 330 ohm resistor | Protects the first pixel's data pin |
 | Breadboard, jumper wires and a box | Hold it all together |
 
 The amplifier and speaker are the same ones the other Open Study Buddy kits use. See the
 [Purchasing Guide](../../learning-graph/teachers-guide/index.md) for where to find them.
+
+The volt meter comes from this
+[AliExpress listing for a 10-pack of 0.28-inch volt meters](https://www.aliexpress.us/item/3256808193169747.html).
+In December 2026 it cost $6.29 plus $6.52 shipping, or about $1.30 per meter. Pick any color.
 
 ## Build It
 
@@ -97,8 +102,9 @@ box. Its QR code opens this page.
 
 ## Ideas for the Box
 
-- Put the four buttons at the corners, in the order red, green, blue, yellow going clockwise.
-- Center the ring so that each quarter points at its button.
+- Put the four buttons inside the ring, in the order red, green, blue, yellow going clockwise.
+- Turn the ring so that each quarter is next to its button.
+- If you add the volt meter, cut its window in a corner of the lid, outside the ring.
 - Cover the ring with thin white plastic or paper to blend each quarter into one glow.
 - Drill a group of holes over the speaker, or you'll hardly hear it.
 - Keep the battery box and the Pico's USB socket easy to reach.
